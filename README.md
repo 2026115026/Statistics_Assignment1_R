@@ -1,2 +1,2 @@
 # Statistics_Assignment1_R
-STA1001 - Normal Distribution (R)
+통계학입문 실습과제 2-2 (R)
